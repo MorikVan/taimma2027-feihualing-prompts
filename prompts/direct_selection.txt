@@ -1,0 +1,10 @@
+任务：从下面的候选中，选择一首接在上一首后面读起来最好的诗。标出的句子是本轮指定句，整首作为上下文。
+
+【上一首】《{prev_title}》{prev_author}
+{prev_text}
+指定句：{prev_line}
+
+【候选】
+{candidates}
+
+只输出JSON：{"choice": 1, "reason": "选择理由"}。choice必须是候选编号。不要输出其他文字。

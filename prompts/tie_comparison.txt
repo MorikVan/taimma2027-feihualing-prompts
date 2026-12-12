@@ -1,0 +1,11 @@
+任务：选出哪首候选接在上一首后面最紧密。判断的是标出的句子之间的联系，整首只作上下文。只从所给候选中选择。
+
+【上一首】《{prev_title}》{prev_author}
+{prev_text}
+指定句：{prev_line}
+
+【候选】
+{candidates}
+
+只输出一个JSON对象：{"choice": 1, "reason": "不超过40字的理由"}。
+choice必须是候选编号；不要输出其他文字。
